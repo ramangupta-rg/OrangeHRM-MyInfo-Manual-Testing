@@ -83,10 +83,6 @@ Test planning and initial test documentation have been prepared. Test execution 
 
 ## Author
 
-Raman Gupta
-
-GitHub: https://github.com/ramangupta-rg
-
 **Raman Gupta**
 
 GitHub: https://github.com/ramangupta-rg
